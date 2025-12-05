@@ -9,7 +9,7 @@
 
 ```yaml
 name: "Justin (Randoneering™)"
-role: "Founding Randoneer @ Randoneering, LLC and Senior Database Engineer"
+role: "Founding Randoneer @ Randoneering, LLC and Senior Data Engineer"
 location: "Gem State"
 passions:
   - 🌲 Outdoor adventures
