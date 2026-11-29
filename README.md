@@ -68,6 +68,7 @@ I keep a handful of packages up to date in [nixpkgs](https://github.com/NixOS/ni
 
 ### Notables
 
+- **Neon Terraform Provider** - worked alongside original maintainer for the community provider to migrate and publish the official Neon Terraform Provider [announcement](https://neon.com/blog/official-neon-terraform-provider)
 - **SCALE 23x speaker** - spoke on "Five Stages of Grieving: Databases in Infrastructure as Code" and "pgFirstAid"
 - **Coder Radio 647** - guest on Coder Radio talking about pgFirstAid → [coder](https://coder.show/647)
 - **Hacker News** - pgFirstAid hit the front page → [hn](https://news.ycombinator.com/item?id=45944951)
